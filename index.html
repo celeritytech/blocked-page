@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Access Blocked</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    :root {
+      --background-color: #000000;
+      --text-color: #ffffff;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--background-color);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: var(--text-color);
+      background: url('https://assets.softr-files.com/applications/4ccb2d88-bc4c-4714-9eab-15ca02e77b2b/assets/91943dc0-bc31-4e14-95de-7890db37a1a3.jpeg') no-repeat center center fixed;
+      background-size: cover;
+    }
+
+    .overlay {
+      background-color: rgba(0, 0, 0, 0.85);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 30px;
+    }
+
+    .message-box {
+      background-color: rgba(255, 255, 255, 0.05);
+      padding: 50px 40px;
+      border-radius: 12px;
+      max-width: 600px;
+      width: 100%;
+      margin-bottom: 30px;
+    }
+
+    .logo {
+      max-width: 120px;
+      margin-bottom: 30px;
+    }
+
+    h1 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 1.2em;
+      margin-bottom: 20px;
+    }
+
+    a {
+      color: #f59c13;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .footer-note {
+      font-size: 0.9em;
+      color: #cccccc;
+      max-width: 600px;
+      opacity: 0.7;
+      line-height: 1.4;
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 2em;
+      }
+
+      p {
+        font-size: 1em;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="overlay">
+    <div class="message-box">
+      <img src="https://www.celerity.ph/images/logosmall.png" alt="Company Logo" class="logo">
+      <h1>We don’t play games.</h1>
+      <p>This website is blocked.</p>
+      <p>If you believe this is a mistake, contact <a href="mailto:celerityct@example.com">IT Team</a>.</p>
+    </div>
+
+    <div class="footer-note">
+      Access to this network is governed by Celerity's Acceptable Use Policy. 
+      Network activity and your screen may be monitored to ensure compliance. 
+      Thank you.
+    </div>
+  </div>
+</body>
+</html>
